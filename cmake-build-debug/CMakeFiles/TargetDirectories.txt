@@ -1,0 +1,3 @@
+/Users/jakubpluhacek/CLionProjects/Komprese/cmake-build-debug/CMakeFiles/Komprese.dir
+/Users/jakubpluhacek/CLionProjects/Komprese/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/jakubpluhacek/CLionProjects/Komprese/cmake-build-debug/CMakeFiles/rebuild_cache.dir
